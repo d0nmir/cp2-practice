@@ -8,17 +8,17 @@ English, please. Russian or Kazakh is fine if you are stuck for a word.
 -->
 
 ### 1. Deployment
-- Step:
-- Log line: ``
-- Changed:
+- Step: Deployment checks
+- Log line: `-> replicas is 1 - run at least 2 copies, so one can fail while another serves`
+- Changed: in deployment.yaml i chnged the replicas to 2 because there have to be at least 2 or more copies, so one can fail while another serves
 
 ### 2. Services and probes
-- Step:
-- Log line: ``
-- Changed:
+- Step: Services and probes checks
+- Log line: `-> readinessProbe uses tcpSocket - it must be httpGet /healthz (a tcpSocket probe keeps passing while your app is frozen)`
+- Changed: in readinessProbe changed the tcpSocket to httpGet because probes have to be real, and added path
 
 ### 3. Configuration and secrets
-- Step:
+- Step: Configuration and secrets checks
 - Log line: ``
 - Changed:
 
