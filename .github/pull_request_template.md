@@ -19,7 +19,7 @@ English, please. Russian or Kazakh is fine if you are stuck for a word.
 
 ### 3. Configuration and secrets
 - Step: Configuration and secrets checks
-- Log line: ``
+- Log line: `> only PORT comes from a ConfigMap - move at least one more setting there; the container reads Secret 'notes-config' (env API_KEY); only 'app-secret'`
 - Changed:
 
 ### 4. GitOps
