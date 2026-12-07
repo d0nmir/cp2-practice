@@ -8,9 +8,9 @@ English, please. Russian or Kazakh is fine if you are stuck for a word.
 -->
 
 ### 1. Deployment
-- Step:
-- Log line: ``
-- Changed:
+- Step: Deployment checks
+- Log line: `-> replicas is 1 - run at least 2 copies, so one can fail while another serves`
+- Changed: replicas 1 to 2
 
 ### 2. Services and probes
 - Step:
