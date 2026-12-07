@@ -41,6 +41,11 @@ spec:
                   key: PORT
             - name: GREETING
               valueFrom:
+                configMapKeyRef:
+                  name: notes-config
+                  key: GREETING
+            - name: GREETING-SECRET
+              valueFrom:
                 secretKeyRef:
                   name: app-secret
                   key: GREETING
