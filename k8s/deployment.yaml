@@ -40,7 +40,6 @@ spec:
                   name: notes-config
                   key: PORT
             - name: GREETING
-              value: "Salem"
             - name: API_KEY
               valueFrom:
                 secretKeyRef:
