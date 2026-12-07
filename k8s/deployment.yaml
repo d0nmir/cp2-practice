@@ -5,7 +5,7 @@ metadata:
   labels:
     app: notes
 spec:
-  replicas: 1
+  replicas: 2
   strategy:
     type: RollingUpdate
     rollingUpdate:
@@ -34,7 +34,7 @@ spec:
             - name: http
               containerPort: 8080
           env:
-            - name: PORT
+            - name: notes-config
               valueFrom:
                 configMapKeyRef:
                   name: notes-config
@@ -44,10 +44,11 @@ spec:
             - name: API_KEY
               valueFrom:
                 secretKeyRef:
-                  name: app-secret
-                  key: API_KEY
+                  name: notes-config
+                  key: GREETING
           readinessProbe:
-            tcpSocket:
+            httpGet:
+            path: /healtz
               port: http
             periodSeconds: 5
             failureThreshold: 3
