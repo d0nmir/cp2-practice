@@ -49,4 +49,6 @@ live adds the last 10. The exact rules are in `checkpoint/mark_cp2.py`.
 
 If a deploy goes wrong, roll it back on the cluster:
 
+   git revert
+
     kubectl rollout undo deployment/notes
