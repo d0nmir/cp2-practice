@@ -44,8 +44,8 @@ spec:
             - name: API_KEY
               valueFrom:
                 secretKeyRef:
-                  name: app-secret
-                  key: API_KEY
+                  name: notes-config
+                  key: GREETING
           readinessProbe:
             tcpSocket:
               port: http
